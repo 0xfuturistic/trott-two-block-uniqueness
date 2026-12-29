@@ -1,6 +1,6 @@
 # Two-block uniqueness for Trott numbers
 
-**Diego Estevez · Divine Research**
+**Diego Estevez** ([@0xfuturistic](https://github.com/0xfuturistic)) · Divine Research
 
 [Paper (PDF)](Two_Block_Uniqueness_Trott_Numbers.pdf) · [Lean statements](Lean/Results.lean) · [Verification guide](VERIFICATION.md)
 
@@ -33,8 +33,8 @@ alone, run `python3 -B verify.py`. No Python packages are required.
 - [Residue trace](Checked/spacing.tsv) records all 3,659 modulus trials for 3,654 triples. [Two independent calculations](Arithmetic/compare_spacing.py) check every row.
 - [The bounds script](Arithmetic/bounds.py) verifies the numerical estimates in §§5.1–5.3. See the [arithmetic log](Checked/arithmetic.log).
 
-The [original public proof](https://github.com/lefttosolve2/open-math-agents/pull/329341)
-is credited to [@0xfuturistic](https://github.com/0xfuturistic).
+The proof was submitted by the author ([@0xfuturistic](https://github.com/0xfuturistic)) in
+[PR 329341](https://github.com/lefttosolve2/open-math-agents/pull/329341), merged on 22 December 2026.
 The [verification guide](VERIFICATION.md) distinguishes that proof from the extended companion.
 The paper describes the use of AI and the author's responsibility for the work.
 

@@ -47,6 +47,8 @@ Both the exact minimum and the classification use `Trott.directed_spacing`. For 
 
 ## Public submission and credit
 
-[PR 329341](https://github.com/lefttosolve2/open-math-agents/pull/329341) credits @0xfuturistic. The original [statement](https://github.com/lefttosolve2/open-math-agents/blob/cf14c42587ae66ebff248bb2244ca0a4827f6593/statements/arxiv-2108.03664.lean) and [proof](https://github.com/lefttosolve2/open-math-agents/blob/cf14c42587ae66ebff248bb2244ca0a4827f6593/proofs/arxiv-2108.03664.lean) are unchanged in [Export](Export/). The original template contains an unfinished theorem. Its verifier omits that placeholder during replay and checks the target of `OMA.solution`. The [original checker report](Checked/original-checker.json) concerns that submission alone.
+The proof was submitted by the author ([@0xfuturistic](https://github.com/0xfuturistic)) in [PR 329341](https://github.com/lefttosolve2/open-math-agents/pull/329341), merged on 22 December 2026.
+
+The original [statement](https://github.com/lefttosolve2/open-math-agents/blob/cf14c42587ae66ebff248bb2244ca0a4827f6593/statements/arxiv-2108.03664.lean) and [proof](https://github.com/lefttosolve2/open-math-agents/blob/cf14c42587ae66ebff248bb2244ca0a4827f6593/proofs/arxiv-2108.03664.lean) are unchanged in [Export](Export/). The original template contains an unfinished theorem. Its verifier omits that placeholder during replay and checks the target of `OMA.solution`. The [original checker report](Checked/original-checker.json) concerns that submission alone.
 
 The companion reorganizes and extends the public proof. [TrottSpec.lean](Lean/TrottSpec.lean) narrows the imports and turns the original target into a proposition. The verifier compares every definition and quantifier against the archived statement. Both developments used extensive AI assistance, as described in the paper. The upstream [license](LICENSE) and [notice](NOTICE) are included.
