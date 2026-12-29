@@ -1,0 +1,45 @@
+Public proof, original definitions and target proposition agree.
+Regenerated the complete modular table byte for byte.
+Running python3 -B bounds.py
+§2   Interval and error identities passed in 23,095 sample cases.
+§4.2 B >= 9.5, X >= 4.86, log t < 0.05 and degree cap verified.
+§5.1 W^16 < 2 × (9/2) = 9. Outer exponent 0.128 verified.
+§5.2 Substitution log ratio < -73/250 = -0.292 at the worst endpoint.
+§5.3 3 log(2HTP) < 31.33 - 0.3312 m <= -1163/2500 = -0.4652.
+PASS. All fixed comparisons and polynomial identities verified exactly.
+Running python3 -B test_spacing.py
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.090s
+
+OK
+Running python3 -B compare_spacing.py
+Resolved at multiplier 16 (11, 1, 7) g_-, g_+: 774 13988
+(11,7,10) M=1A=7628609217894865200, |U|=780, |V|=780, g_-=414, g_+=482, required g_+ >= 656
+(11,7,10) M=16A=122057747486317843200, |U|=781, |V|=6240, g_-=414, g_+=482, required g_+ >= 656
+(11,7,10) M=29A=221229667318951090800, |U|=780, |V|=5460, g_-=414, g_+=5858, required g_+ >= 656
+Resolved at multiplier 29 (11, 7, 10) g_-, g_+: 414 5858
+Resolved at multiplier 16 (11, 7, 11) g_-, g_+: 556 2132
+Resolved at multiplier 16 (27, 2, 4) g_-, g_+: 1470 1065790
+Directed bounds passed through D=3 for k=2 and D=k^2 for 3 <= k <= 28.
+Pairs tested at A, 16A, 29A: [3654, 4, 1]
+Orbit sizes with multiplicity: [17042111, 52518, 6240] total 17100869
+Longest orbit: 29280 tight positive bound (k,r,s,g_-,g_+): [(2, 1, 2, 7, 13)]
+(11,7,10) M=1A=7628609217894865200, |U|=780, |V|=780, g_-=414, g_+=482, required g_+ >= 656
+(11,7,10) M=16A=122057747486317843200, |U|=781, |V|=6240, g_-=414, g_+=482, required g_+ >= 656
+(11,7,10) M=29A=221229667318951090800, |U|=780, |V|=5460, g_-=414, g_+=5858, required g_+ >= 656
+Explicit periods and both directed comparisons passed through D=3 for k=2 and D=k^2 for 3 <= k <= 28.
+Triples 3654 successes by pass [3650, 3, 1] orbit sizes summed 17100869
+Both methods and the archived trace agree on all 3659 trials.
+Running python3 -B analytic_tests.py
+Omission recurrence verified coefficientwise on 2026 sets with E up to 9.
+All 91 supports at m=1 through 13 pass the beta, reflection and integrality tests.
+Exact evaluation at 83 admissible boundary and interior points passed.
+The excluded extreme (k,r,s)=(27,1,27) fails the ratio condition as expected.
+Fixed integer comparisons and normalized error bounds passed.
+Vertex B=19/2, X=243/50, q=479/500 passes with G(96)=-2288711/1215000.
+Vertex B=243/25, X=243/50, q=479/500 passes with G(96)=-186493/125000.
+Vertex B=19/2, X=19/2, q=479/500 passes with G(96)=-53086367/375000.
+PASS. The script tests selected steps with exact arithmetic.
+Lean was not run. Use --lean to compile and replay.
+All requested checks passed.

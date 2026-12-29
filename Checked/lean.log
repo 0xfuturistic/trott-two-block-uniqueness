@@ -1,0 +1,123 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking PaperBounds
+Checking Frequency
+Checking TrottSpec
+Checking Sieve
+Checking Periods
+Checking Interpolation
+Checking Digits
+Checking OrbitDefs
+Checking FactorialBounds
+Checking PadeBlocks
+Checking DensityBound
+Checking DegreeChoice
+Checking OrbitProof
+Checking FiniteDefs
+Checking Grouping
+Checking BetaIntegral
+Checking Coefficients
+Checking Hints
+Checking OuterBlocks
+Checking SharpCensus
+Checking DoubleGap
+Checking FiniteLink
+Checking Exact
+Checking Shared
+Checking Classification
+Checking FrequencyPairs
+Checking Multiply
+Checking Uniqueness
+Checking Trott
+Checking Results
+Trott.single_endpoint_unique {x : ℝ} {b c : ℕ} (hx : 0 < x) (h1 : x < 1) (hi : Irrational x) (hb : 2 ≤ b) (hc : 2 ≤ c)
+  (h : Trott.agrees b x 2) (g : Trott.agrees c x 2) : b = c
+Trott.original_solution : OMA.S_arxiv_2108_03664.OriginalQuestion
+Trott.one_block_example : Trott.OneBlock 2 (2 - √2) ∧ Trott.OneBlock 3 (2 - √2)
+Trott.admissible_pair {b c a k : ℕ} (hk : 1 ≤ k) (ha : 1 ≤ a) (hbc : b < c) :
+  Trott.Admissible k a b ∧ Trott.Admissible k a c ↔
+    2 ≤ k ∧ ∃ r s, b = k ^ 2 + r ∧ c = k ^ 2 + s ∧ 1 ≤ r ∧ r < s ∧ s ≤ k ∧ k / r = a ∧ k / s = a
+Trott.manyBases_iff {k a h : ℕ} (hk : 1 ≤ k) (ha : 1 ≤ a) (hh : 2 ≤ h) : Trott.ManyBases k a h ↔ h ≤ k / a - k / (a + 1)
+Trott.manyBases_least {a h : ℕ} (ha : 1 ≤ a) (hh : 2 ≤ h) :
+  IsLeast {k | 1 ≤ k ∧ Trott.ManyBases k a h} (a * ((a + 1) * (h - 1) + 1))
+Trott.Frequency.sharedPairs_error (k : ℕ) :
+  |↑(Trott.Frequency.sharedPairs k).card - (Real.pi ^ 2 / 6 - 3 / 2) * ↑k ^ 2| ≤ 3 / 2 * ↑k
+Trott.Frequency.sharedPairs_limit :
+  Filter.Tendsto (fun k => ↑(Trott.Frequency.sharedPairs k).card / ↑(Trott.Frequency.allPairs k).card) Filter.atTop
+    (nhds (Real.pi ^ 2 / 3 - 3))
+Trott.exact_minimum {k r s b c : ℕ} (hr : 1 ≤ r) (hrs : r < s) (hs : s ≤ k) (hb : b = k ^ 2 + r) (hc : c = k ^ 2 + s)
+  (D : ℝ) (hd : 0 ≤ D) (hD : D ≤ ↑k ^ 2 - 1) :
+  IsLeast {x | ∃ L m, 1 ≤ m ∧ x = |↑r * ↑b ^ L - ↑s * ↑c ^ m - D|} (↑s * ↑c - ↑r * ↑b + D)
+Trott.exact_minimum_extended {k r s b c : ℕ} (hk : 3 ≤ k) (hr : 1 ≤ r) (hrs : r < s) (hs : s ≤ k) (hb : b = k ^ 2 + r)
+  (hc : c = k ^ 2 + s) (D : ℝ) (hd : 0 ≤ D) (hD : D ≤ ↑k ^ 2) :
+  IsLeast {x | ∃ L m, 1 ≤ m ∧ x = |↑r * ↑b ^ L - ↑s * ↑c ^ m - D|} (↑s * ↑c - ↑r * ↑b + D)
+Trott.shift_obstruction (D : ℝ) (hd : 3 < D) : |5 ^ 2 - 2 * 6 - D| < |5 - 2 * 6 - D|
+Pade.double_gap (m b c s : ℕ) (p : ℤ) :
+  96 ≤ m →
+    730 ≤ b →
+      b < c →
+        1 ≤ s → s ^ 2 ≤ b → (c - b) ^ 2 ≤ b → 729 * (c - b) ≤ 25 * b → 2 / ↑b ^ (m - 1) < |(↑c / ↑b) ^ m - ↑p / ↑s|
+Replaying 30 modules
+PaperBounds replayed 3 logical declarations
+Frequency replayed 31 logical declarations
+TrottSpec replayed 6 logical declarations
+Sieve replayed 44 logical declarations
+Periods replayed 22 logical declarations
+Interpolation replayed 68 logical declarations
+Digits replayed 73 logical declarations
+OrbitDefs replayed 7 logical declarations
+FactorialBounds replayed 15 logical declarations
+PadeBlocks replayed 3 logical declarations
+DensityBound replayed 12 logical declarations
+DegreeChoice replayed 12 logical declarations
+OrbitProof replayed 18 logical declarations
+FiniteDefs replayed 13 logical declarations
+Grouping replayed 15 logical declarations
+BetaIntegral replayed 8 logical declarations
+Already checked theorem with identical type Pade.moment.eq_1
+Coefficients replayed 36 logical declarations
+Hints replayed 31 logical declarations
+OuterBlocks replayed 7 logical declarations
+SharpCensus replayed 31 logical declarations
+DoubleGap replayed 14 logical declarations
+FiniteLink replayed 38 logical declarations
+Exact replayed 52 logical declarations
+Shared replayed 34 logical declarations
+Classification replayed 41 logical declarations
+FrequencyPairs replayed 32 logical declarations
+Multiply replayed 22 logical declarations
+Uniqueness replayed 6 logical declarations
+Trott replayed 5 logical declarations
+Results replayed 0 logical declarations
+Trott.original_solution depends on #[propext, Classical.choice, Quot.sound]
+Trott.disjoint depends on #[propext, Classical.choice, Quot.sound]
+Trott.two_blocks_unique depends on #[propext, Classical.choice, Quot.sound]
+Trott.single_endpoint_unique depends on #[propext, Classical.choice, Quot.sound]
+Trott.one_block_overlap depends on #[propext, Classical.choice, Quot.sound]
+Trott.one_block_example depends on #[propext, Classical.choice, Quot.sound]
+Trott.one_block_not_unique depends on #[propext, Classical.choice, Quot.sound]
+Trott.shared_shape depends on #[propext, Classical.choice, Quot.sound]
+Trott.admissible_pair depends on #[propext, Classical.choice, Quot.sound]
+Trott.manyBases_iff depends on #[propext, Classical.choice, Quot.sound]
+Trott.manyBases_least depends on #[propext, Classical.choice, Quot.sound]
+Trott.Frequency.sharedPairs_card depends on #[propext, Classical.choice, Quot.sound]
+Trott.Frequency.sharedPairs_error depends on #[propext, Classical.choice, Quot.sound]
+Trott.Frequency.count_asymptotic depends on #[propext, Classical.choice, Quot.sound]
+Trott.Frequency.sharedPairs_limit depends on #[propext, Classical.choice, Quot.sound]
+Trott.power_separation depends on #[propext, Classical.choice, Quot.sound]
+Trott.corrected_spacing depends on #[propext, Classical.choice, Quot.sound]
+Trott.directed_spacing depends on #[propext, Classical.choice, Quot.sound]
+Trott.exact_minimum depends on #[propext, Classical.choice, Quot.sound]
+Trott.exact_minimum_extended depends on #[propext, Classical.choice, Quot.sound]
+Trott.shift_obstruction depends on #[propext, Classical.choice, Quot.sound]
+Sharp.block_sound depends on #[propext, Quot.sound]
+Sharp.certified depends on #[propext, Quot.sound]
+Sharp.small_spacing depends on #[propext, Classical.choice, Quot.sound]
+Sieve.verifyPlain_sound depends on #[propext, Classical.choice, Quot.sound]
+Pade.double_gap depends on #[propext, Classical.choice, Quot.sound]
+Pade.uniform_gap depends on #[propext, Classical.choice, Quot.sound]
+PaperBounds.perturbation depends on #[propext, Classical.choice, Quot.sound]
+PaperBounds.decomposition depends on #[propext, Classical.choice, Quot.sound]
+PaperBounds.scaled_value depends on #[propext, Classical.choice, Quot.sound]
+Checked 30 required theorems.
+Omitted 8 unsafe or partial compiler declarations.
+Fresh kernel accepted 699 logical declarations. No added axioms.

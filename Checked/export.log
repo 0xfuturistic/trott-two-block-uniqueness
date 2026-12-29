@@ -1,0 +1,26 @@
+proofs/arxiv-2108.03664.lean ed44a0cb3050595875ced308323d85e65a4d80264852c0290b14f59e25a114a3
+statements/arxiv-2108.03664.lean 8106176482fbd49b09dba7aac0c2e06f81941847c8e3bddab46d4b7c79f27396
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Compiling the original problem statement (one placeholder warning expected)
+OMAStatements/S_arxiv_2108_03664.lean:25:8: warning: declaration uses `sorry`
+Compiling the submitted proof
+Printing the checked declarations and their dependencies
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trott.single_endpoint_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trott.corrected_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trott.shared_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+OMA.solution (b c : ℕ) (x : ℝ) : b ≠ c → OMA.S_arxiv_2108_03664.IsTrott b x → OMA.S_arxiv_2108_03664.IsTrott c x → False
+Trott.single_endpoint_unique {x : ℝ} {b c : ℕ} (hx : 0 < x) (h1 : x < 1) (hi : Irrational x) (hb : 2 ≤ b) (hc : 2 ≤ c)
+  (h : Trott.agrees b x 2) (g : Trott.agrees c x 2) : b = c
+Trott.corrected_spacing {k r s b c L m : ℕ} (hk : 2 ≤ k) (hr : 1 ≤ r) (hrs : r < s) (hs : s ≤ k) (hb : b = k ^ 2 + r)
+  (hc : c = k ^ 2 + s) (hm : 1 ≤ m) :
+  r * b ^ L + c / s + k ≤ s * c ^ m + b / r ∨ s * c ^ m + b / r + k ≤ r * b ^ L + c / s
+Trott.shared_shape {b c a k L m : ℕ} {x y : ℝ} (rows : Close.Complete 27) (hk : 1 ≤ k) (hbc : b < c)
+  (h : Trott.Window b k a L x) (g : Trott.Window c k a m y) :
+  2 ≤ k ∧ L = 1 ∧ ∃ r s, b = k ^ 2 + r ∧ c = k ^ 2 + s ∧ 1 ≤ r ∧ r < s ∧ s ≤ k
+Replaying without the problem's placeholder
+OMAStatements/S_arxiv_2108_03664 replayed 5 logical declarations
+Candidate replayed 541 logical declarations
+OMA.solution has exactly the original target type. The placeholder is absent.
+Omitted 6 unsafe or partial compiler declarations.
+Fresh kernel accepted 546 logical declarations. No added axioms.

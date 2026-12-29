@@ -1,0 +1,27 @@
+# Lean and Lake
+.lake/
+*.olean
+*.olean.*
+*.ilean
+*.ir
+
+# Python
+__pycache__/
+*.pyc
+
+# LaTeX
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Keep only the published verification transcripts.
+!/Checked/arithmetic.log
+!/Checked/lean.log
+!/Checked/export.log
+
+# Desktop metadata
+.DS_Store
+Thumbs.db
