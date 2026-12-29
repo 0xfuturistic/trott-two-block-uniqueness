@@ -1,7 +1,5 @@
 # Two-block uniqueness for Trott numbers
 
-**Diego Estevez** ([@0xfuturistic](https://github.com/0xfuturistic)) · Divine Research
-
 [Paper (PDF)](Two_Block_Uniqueness_Trott_Numbers.pdf) · [Lean statements](Lean/Results.lean) · [Verification guide](VERIFICATION.md)
 
 An irrational number in (0, 1) is a Trott number in base *b* if its base-*b* digits
