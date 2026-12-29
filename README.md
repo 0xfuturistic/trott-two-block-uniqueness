@@ -1,6 +1,6 @@
 # Two-block uniqueness for Trott numbers
 
-[Paper (PDF)](Two_Block_Uniqueness_Trott_Numbers.pdf) · [Lean statements](Lean/Results.lean) · [Verification guide](VERIFICATION.md)
+[Download the paper (PDF)](https://raw.githubusercontent.com/0xfuturistic/trott-two-block-uniqueness/v1.0/Two_Block_Uniqueness_Trott_Numbers.pdf) · [Lean statements](Lean/Results.lean) · [Verification guide](VERIFICATION.md)
 
 An irrational number in (0, 1) is a Trott number in base *b* if its base-*b* digits
 are obtained by concatenating its continued fraction entries, each written in base *b*.

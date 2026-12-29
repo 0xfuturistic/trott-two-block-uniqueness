@@ -1,6 +1,6 @@
 # Verification guide
 
-[Two-block uniqueness for Trott numbers](Two_Block_Uniqueness_Trott_Numbers.pdf) by Diego Estevez, Divine Research.
+[Two-block uniqueness for Trott numbers (PDF download)](https://raw.githubusercontent.com/0xfuturistic/trott-two-block-uniqueness/v1.0/Two_Block_Uniqueness_Trott_Numbers.pdf) by Diego Estevez, Divine Research.
 
 ## Verification
 
